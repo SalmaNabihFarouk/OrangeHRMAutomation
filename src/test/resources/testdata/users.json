@@ -1,0 +1,10 @@
+[
+  {
+    "username": "Admin",
+    "password": "admin123",
+    "employeeName": "Ahmed",
+    "invalidEmployeeName": "zzzNoSuchEmployee",
+    "firstName": "Omar",
+    "lastName": "Tester"
+  }
+]
